@@ -1,0 +1,32 @@
+{
+  "generation_date": "2025-09-30T17:12:29.382475",
+  "random_seed": 42,
+  "total_players": 10,
+  "total_games": 90,
+  "seasons": [
+    "2020-21",
+    "2021-22",
+    "2022-23"
+  ],
+  "data_points": 900,
+  "columns": [
+    "game_id",
+    "season",
+    "game_number",
+    "player_id",
+    "position",
+    "class_year",
+    "injury_risk",
+    "minutes_played",
+    "points",
+    "rebounds",
+    "assists",
+    "steals",
+    "blocks",
+    "turnovers",
+    "fg_attempted",
+    "fg_made",
+    "fg_percentage",
+    "efficiency_rating"
+  ]
+}
